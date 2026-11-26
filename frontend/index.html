@@ -4,16 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Search Engine</title>
-  <link rel="css" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <nav class="navbar">
+    <a href="#">Search bar</a>
+    <a href="#">Search verticals</a>
+    <a href="#">Tools</a>
+  </nav>
+
   <h1>OSSE</h1>
   <p>Sorry, this website is currently unavailable.</p>
-  <button class="button">search</button>
-  <nav class="navbar">
-    <a href="#">account</a>
-    <a href="#">history</a>
-    <a href="#">settings</a>
-  </nav>
+
+  <form action="results.html" method="GET">
+    <input type="text" name="q" placeholder="Type search..." required>
+    <button type="submit" class="button">Search</button>
+  </form>
 </body>
 </html>
