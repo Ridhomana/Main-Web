@@ -3,20 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Search Engine</title>
+  <title>Homepage</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
-  <nav class="navbar">
-    <a href="#"></a>
-    <a href="#"></a>
-    <a href="#"></a>
-  </nav>
-  <h1>OBSIDIAN</h1>
-  <p></p>
+  <header>
+    <nav class="navbar">
+      <a href="#Home">Home</a>
+      <a href="#About">About</a>
+      <a href="#Settings">Settings</a>
+    </nav>
+    <h1><b>ireng.org</b></h1>
+    <p>Welcome to ireng.org, where you can find all the information you need.</p>
+  </header>
   <form action="results.html" method="GET">
     <div class="search-container">
-      <input type="text" name="q" placeholder="Type search..." required>
+      <input type="text" name="q" placeholder="Type search..." required class="search-input">
       <button type="submit" class="button">Search</button>
     </div>
   </form>
