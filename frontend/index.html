@@ -20,7 +20,9 @@
     <p align="center">Welcome to ireng.org, where you can find all the information you need.</p>
     <form action="/search" method="GET" class="search-form">
       <div class="search-container">
-        <input type="text" name="q" placeholder="Type search..." required class="search-input">
+        <input type="text" id="search-input" placeholder="Type search..." autocomplete="off">
+        <div id="search-results"></div>
+        <script src="app.js"></script>
         <button type="submit" class="button">Search</button>
       </div>
     </form>
